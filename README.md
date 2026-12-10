@@ -1,6 +1,6 @@
 # Tiny Wins – Habit Tracker
 
-Tiny Wins is a simple Java-based habit tracking application developed using Object-Oriented Programming (OOP) concepts.
+Tiny Wins is a simple Java based habit tracking application developed using Object Oriented Programming concepts.
 
 ### Features
 - Add and manage daily habits.
