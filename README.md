@@ -9,7 +9,7 @@ Tiny Wins is a simple Java based habit tracking application developed using Obje
 - Track personal progress through a simple interface.
 
 ### Technologies Used
-- Java
+- Java Swing
 - Eclipse IDE
 
 ### Project Members
